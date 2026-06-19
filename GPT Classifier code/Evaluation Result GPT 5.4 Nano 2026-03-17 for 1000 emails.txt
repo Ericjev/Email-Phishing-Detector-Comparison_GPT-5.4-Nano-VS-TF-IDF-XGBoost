@@ -1,0 +1,43 @@
+===================================
+MODEL PERFORMANCE
+===================================
+Accuracy : 0.5830
+Precision: 0.5522
+Recall   : 0.9981
+F1-Score : 0.7110
+
+===================================
+GROUND TRUTH DISTRIBUTION
+===================================
+label
+1    514
+0    486
+Name: count, dtype: int64
+
+===================================
+PREDICTION DISTRIBUTION
+===================================
+llm_prediction
+phishing      929
+legitimate     71
+Name: count, dtype: int64
+
+===================================
+PREDICTION PERCENTAGES
+===================================
+llm_prediction
+phishing      92.9
+legitimate     7.1
+Name: proportion, dtype: float64
+
+===================================
+CONFUSION MATRIX
+===================================
+[[ 70 416]
+ [  1 513]]
+
+Interpretation:
+TN (Legitimate -> Legitimate): 70
+FP (Legitimate -> Phishing)  : 416
+FN (Phishing -> Legitimate)  : 1
+TP (Phishing -> Phishing)    : 513
